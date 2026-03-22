@@ -1,0 +1,38 @@
+# Process Mining
+pm4py>=2.7.0
+
+# LLM
+anthropic>=0.40.0
+openai>=1.0.0
+
+# Data
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Visualization
+matplotlib>=3.7.0
+graphviz>=0.20.0
+d3>=0.7.0  # For interactive SVG in HTML reports
+
+# Template
+jinja2>=3.1.0
+
+# Config
+python-dotenv>=1.0.0
+
+# CLI
+click>=8.1.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Type checking
+mypy>=1.5.0
+
+# PDF export (optional)
+weasyprint>=60.0
+pdfkit>=1.0.0
+
+# YAML support
+pyyaml>=6.0

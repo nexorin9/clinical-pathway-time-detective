@@ -1,0 +1,100 @@
+{
+  "pathway_id": "acute_appendicitis",
+  "name": "急性阑尾炎临床路径",
+  "disease_code": "K35.9",
+  "disease_name": "急性阑尾炎",
+  "description": "急性阑尾炎标准临床路径（入院→检验→影像→术前准备→手术→术后监测→用药→出院）",
+  "version": "1.0",
+  "nodes": [
+    {
+      "node_id": "AA001",
+      "name": "入院",
+      "event_type": "入院",
+      "description": "入院评估完善检查",
+      "sequence_order": 1,
+      "expected_duration_minutes": 120,
+      "allowed_time_window_minutes": 60,
+      "is_optional": false
+    },
+    {
+      "node_id": "AA002",
+      "name": "实验室检查",
+      "event_type": "检验",
+      "description": "血常规、尿常规、生化检查",
+      "sequence_order": 2,
+      "expected_duration_minutes": 60,
+      "allowed_time_window_minutes": 120,
+      "is_optional": false
+    },
+    {
+      "node_id": "AA003",
+      "name": "影像学检查",
+      "event_type": "影像",
+      "description": "腹部超声或CT",
+      "sequence_order": 3,
+      "expected_duration_minutes": 30,
+      "allowed_time_window_minutes": 120,
+      "is_optional": false
+    },
+    {
+      "node_id": "AA004",
+      "name": "术前准备",
+      "event_type": "其他",
+      "description": "术前评估、备皮、禁食",
+      "sequence_order": 4,
+      "expected_duration_minutes": 180,
+      "allowed_time_window_minutes": 120,
+      "is_optional": false
+    },
+    {
+      "node_id": "AA005",
+      "name": "手术治疗",
+      "event_type": "手术",
+      "description": "腹腔镜或开腹阑尾切除术",
+      "sequence_order": 5,
+      "expected_duration_minutes": 90,
+      "allowed_time_window_minutes": 60,
+      "is_optional": false
+    },
+    {
+      "node_id": "AA006",
+      "name": "术后监测",
+      "event_type": "护理",
+      "description": "术后生命体征监测",
+      "sequence_order": 6,
+      "expected_duration_minutes": 240,
+      "allowed_time_window_minutes": 120,
+      "is_optional": false
+    },
+    {
+      "node_id": "AA007",
+      "name": "术后用药",
+      "event_type": "用药",
+      "description": "抗生素、止痛药",
+      "sequence_order": 7,
+      "expected_duration_minutes": 30,
+      "allowed_time_window_minutes": 60,
+      "is_optional": false
+    },
+    {
+      "node_id": "AA008",
+      "name": "术后检查",
+      "event_type": "检验",
+      "description": "复查血常规",
+      "sequence_order": 8,
+      "expected_duration_minutes": 30,
+      "allowed_time_window_minutes": 60,
+      "is_optional": true
+    },
+    {
+      "node_id": "AA009",
+      "name": "出院评估",
+      "event_type": "出院",
+      "description": "伤口评估、医嘱交代",
+      "sequence_order": 9,
+      "expected_duration_minutes": 60,
+      "allowed_time_window_minutes": 120,
+      "is_optional": false
+    }
+  ]
+}

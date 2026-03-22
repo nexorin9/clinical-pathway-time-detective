@@ -1,0 +1,90 @@
+{
+  "pathway_id": "cap",
+  "name": "社区获得性肺炎临床路径",
+  "disease_code": "J18.9",
+  "disease_name": "社区获得性肺炎",
+  "description": "成人社区获得性肺炎标准临床路径（入院→检验→影像→抗感染→支持治疗→病情评估→出院）",
+  "version": "1.0",
+  "nodes": [
+    {
+      "node_id": "CAP001",
+      "name": "入院",
+      "event_type": "入院",
+      "description": "入院评估、病情分级",
+      "sequence_order": 1,
+      "expected_duration_minutes": 120,
+      "allowed_time_window_minutes": 60,
+      "is_optional": false
+    },
+    {
+      "node_id": "CAP002",
+      "name": "实验室检查",
+      "event_type": "检验",
+      "description": "血常规、C反应蛋白、降钙素原、血培养",
+      "sequence_order": 2,
+      "expected_duration_minutes": 60,
+      "allowed_time_window_minutes": 120,
+      "is_optional": false
+    },
+    {
+      "node_id": "CAP003",
+      "name": "影像学检查",
+      "event_type": "影像",
+      "description": "胸部X线或CT",
+      "sequence_order": 3,
+      "expected_duration_minutes": 30,
+      "allowed_time_window_minutes": 60,
+      "is_optional": false
+    },
+    {
+      "node_id": "CAP004",
+      "name": "经验性抗感染",
+      "event_type": "用药",
+      "description": "根据指南选择抗生素",
+      "sequence_order": 4,
+      "expected_duration_minutes": 30,
+      "allowed_time_window_minutes": 120,
+      "is_optional": false
+    },
+    {
+      "node_id": "CAP005",
+      "name": "支持治疗",
+      "event_type": "用药",
+      "description": "补液、退热、化痰",
+      "sequence_order": 5,
+      "expected_duration_minutes": 30,
+      "allowed_time_window_minutes": 60,
+      "is_optional": false
+    },
+    {
+      "node_id": "CAP006",
+      "name": "病情评估",
+      "event_type": "检查",
+      "description": "呼吸频率、血氧饱和度",
+      "sequence_order": 6,
+      "expected_duration_minutes": 15,
+      "allowed_time_window_minutes": 30,
+      "is_optional": false
+    },
+    {
+      "node_id": "CAP007",
+      "name": "复查检查",
+      "event_type": "检验",
+      "description": "复查血常规、炎症指标",
+      "sequence_order": 7,
+      "expected_duration_minutes": 30,
+      "allowed_time_window_minutes": 60,
+      "is_optional": true
+    },
+    {
+      "node_id": "CAP008",
+      "name": "出院评估",
+      "event_type": "出院",
+      "description": "症状评估、医嘱交代、口服抗生素",
+      "sequence_order": 8,
+      "expected_duration_minutes": 60,
+      "allowed_time_window_minutes": 120,
+      "is_optional": false
+    }
+  ]
+}

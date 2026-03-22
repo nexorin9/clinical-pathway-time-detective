@@ -1,0 +1,38 @@
+digraph process_map {
+  rankdir=LR;
+  node [shape=box, style="rounded,filled", fontname="Arial"];
+  edge [fontname="Arial"];
+  label="患者流程图\n(流程发现)";
+  labelloc=t;
+  fontsize=16;
+
+  "入院:入院" [label="入院:入院\n(频率:30)", fillcolor="#90EE90"];
+  "检验:实验室检查" [label="检验:实验室检查\n(频率:28)", fillcolor="#DDA0DD"];
+  "影像:影像学检查" [label="影像:影像学检查\n(频率:28)", fillcolor="#DDA0DD"];
+  "其他:术前准备" [label="其他:术前准备\n(频率:29)", fillcolor="#D3D3D3"];
+  "手术:手术治疗" [label="手术:手术治疗\n(频率:30)", fillcolor="#FFB6C1"];
+  "护理:术后监测" [label="护理:术后监测\n(频率:28)", fillcolor="#E6E6FA"];
+  "用药:术后用药" [label="用药:术后用药\n(频率:28)", fillcolor="#FFD700"];
+  "出院:出院评估" [label="出院:出院评估\n(频率:30)", fillcolor="#87CEEB"];
+  "会诊:会诊" [label="会诊:会诊\n(频率:9)", fillcolor="#D3D3D3"];
+  "会诊:额外检查" [label="会诊:额外检查\n(频率:2)", fillcolor="#D3D3D3"];
+
+  "手术:手术治疗" -> "护理:术后监测" [label="28\n(120min)"];
+  "用药:术后用药" -> "出院:出院评估" [label="28\n(2700min)"];
+  "其他:术前准备" -> "手术:手术治疗" [label="27\n(1140min)"];
+  "护理:术后监测" -> "用药:术后用药" [label="26\n(60min)"];
+  "入院:入院" -> "检验:实验室检查" [label="25\n(120min)"];
+  "检验:实验室检查" -> "影像:影像学检查" [label="23\n(60min)"];
+  "影像:影像学检查" -> "其他:术前准备" [label="17\n(124min)"];
+  "会诊:会诊" -> "其他:术前准备" [label="9\n(60min)"];
+  "影像:影像学检查" -> "会诊:会诊" [label="7\n(60min)"];
+  "入院:入院" -> "影像:影像学检查" [label="5\n(132min)"];
+  "检验:实验室检查" -> "其他:术前准备" [label="3\n(140min)"];
+  "影像:影像学检查" -> "检验:实验室检查" [label="3\n(60min)"];
+  "护理:术后监测" -> "出院:出院评估" [label="2\n(2760min)"];
+  "手术:手术治疗" -> "用药:术后用药" [label="2\n(180min)"];
+  "其他:术前准备" -> "会诊:额外检查" [label="2\n(0min)"];
+  "会诊:额外检查" -> "手术:手术治疗" [label="2\n(1140min)"];
+  "检验:实验室检查" -> "会诊:会诊" [label="2\n(90min)"];
+  "影像:影像学检查" -> "手术:手术治疗" [label="1\n(1260min)"];
+}
